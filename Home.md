@@ -1,6 +1,6 @@
 Welcome to the ethereum-dapp-supply-chain wiki!
 
-These diagrams were generated using LucidChart
+These diagrams were generated using [LucidChart](https://www.lucidchart.com/)
 
 ## UML Architecture Diagrams
 
