@@ -20,4 +20,4 @@ These diagrams were generated using [LucidChart](https://www.lucidchart.com/)
 ***
 
 ### Class Diagram
-![Class Diagram](https://github.com/stevenhankin/secure-cert-blockchain/blob/master/UML%20Class%20Diagram.png)
+![Class Diagram](https://github.com/stevenhankin/ethereum-dapp-supply-chain/blob/master/Documentation/UML%20Class%20Diagram.png)
